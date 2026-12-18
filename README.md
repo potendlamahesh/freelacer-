@@ -1,6 +1,6 @@
-# freelance.maheshp.in
+# freelancer.maheshp.in (freelance landing page)
 
-Portfolio website of Mahesh Potendla. Plain HTML, CSS and JavaScript, no build step.
+Freelance landing page of Mahesh Potendla: mobile apps (Flutter), AI features and websites for clients. Plain HTML, CSS and JavaScript, no build step.
 
 ## Structure
 
